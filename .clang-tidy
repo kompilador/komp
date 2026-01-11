@@ -1,0 +1,33 @@
+---
+Checks: >
+  -*,
+  cppcoreguidelines-*,
+  modernize-*,
+  performance-*,
+  bugprone-*,
+  readability-*
+
+WarningsAsErrors: >
+  cppcoreguidelines-*,
+  bugprone-*
+
+AnalyzeTemporaryDtors: true
+HeaderFileExtensions:
+  - ''
+  - h
+  - hh
+  - hpp
+  - hxx
+ImplementationFileExtensions:
+  - c
+  - cc
+  - cpp
+  - cxx
+HeaderFilterRegex: ''
+ExcludeHeaderFilterRegex: ''
+FormatStyle:     google
+User:            akul
+CheckOptions:    {}
+SystemHeaders:   false
+...
+

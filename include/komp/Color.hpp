@@ -1,5 +1,5 @@
-#ifndef MINIC_COLOR_H
-#define MINIC_COLOR_H
+#ifndef KOMP_COLOR_H
+#define KOMP_COLOR_H
 
 #define RED "\x1b[31m"
 #define GREEN "\x1b[32m"
